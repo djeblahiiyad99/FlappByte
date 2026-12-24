@@ -1,0 +1,9 @@
+NIMG equ 19
+HEAP equ 270485
+IMG_BG equ 1
+IMG_BASE equ 2
+IMG_PIPE equ 3
+IMG_BIRD equ 4
+IMG_MSG equ 7
+IMG_OVER equ 8
+IMG_DIGIT equ 9
